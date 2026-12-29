@@ -49,6 +49,10 @@ Vigour monitoring of 18,232 olive trees (10 ha) with three multispectral drone f
 
 ![Management zones and NDVI change](practica2/figuras/F7_zonificacion.png)
 
+**Drone vs Sentinel-2 NDVI at 10 m** (winter, summer, pre-harvest; dashed line = 1:1, red line = regression)
+
+![Drone vs Sentinel-2 NDVI scatter plots](practica2/figuras/F4_dron_vs_satelite_10m.png)
+
 **Limitation:** radiometric calibration differed between flights, and February used a different camera, so part of the change between dates may not come from the crop.
 
 **Tools:** Agisoft Metashape, Python (rasterio, pandas, SciPy, scikit-learn, matplotlib)
