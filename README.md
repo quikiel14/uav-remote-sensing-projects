@@ -49,9 +49,9 @@ Vigour monitoring of 18,232 olive trees (10 ha) with three multispectral drone f
 
 ![Management zones and NDVI change](practica2/figuras/F7_zonificacion.png)
 
-**NDVI histograms by date** (left: drone, 18,232 trees; right: Sentinel-2, 903 pixels)
+**NDVI histograms from Agisoft Metashape** (February, July, October; left side = soil, right peak = tree canopy)
 
-![NDVI histograms by date](practica2/figuras/F9_histogramas_ndvi.png)
+![NDVI histograms from Metashape](practica2/figuras/Metashape_histogramas_NDVI.png)
 
 **Drone vs Sentinel-2 NDVI at 10 m** (winter, summer, pre-harvest; dashed line = 1:1, red line = regression)
 
